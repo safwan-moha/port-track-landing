@@ -2,6 +2,11 @@ import { Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Header() {
+
+  const gotoWebApp = () => {
+    window.location.href = "https://port-track-nu.vercel.app/login";
+  }
+
   return (
     <header className="bg-card border-b border-card-border">
       <div className="max-w-7xl mx-auto px-6 py-4">
@@ -64,12 +69,14 @@ export default function Header() {
               variant="ghost" 
               className="text-muted-foreground hover:text-foreground"
               data-testid="button-login"
+              onClick={gotoWebApp}
             >
               Log in
             </Button>
             <Button 
               className="bg-primary text-primary-foreground"
               data-testid="button-signup"
+              onClick={gotoWebApp}
             >
               Sign up
             </Button>
